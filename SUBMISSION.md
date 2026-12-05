@@ -2,7 +2,7 @@
 
 **Candidate Name:** Milan Chaudhary  
 **Institution & Roll Identifier:** Vellore Institute of Technology Bhopal | 23BAI10170  
-**GitHub Repository Link:** [PUBLIC REPOSITORY URL]  
+**GitHub Repository Link:** (https://github.com/MilanChaudhary15/yubi-voiceguard)  
 **Target Commit Hash:** [FROZEN 7–40 CHARACTER SHA]
 
 ## 1. Problem Definition
@@ -23,7 +23,7 @@ The deliverable exposes a CLI and machine-readable JSONL outputs so an evaluatio
 
 The pipeline is: JSONL ingestion → schema validation → stateless policy evaluation → evidence-backed audit result → JSONL persistence and aggregate metrics. Each call is independently auditable. The rule engine currently checks credential solicitation, sensitive identifier disclosure, guaranteed-return claims and unresolved human-escalation requests.
 
-Python 3.12 standard-library components keep the runtime dependency surface small. Compiled regular expressions provide predictable per-turn checks. A bounded `ThreadPoolExecutor` enables concurrent call evaluation while preserving input order. The design separates models, policies, auditing, metrics and CLI concerns.
+Python 3.11.5 standard-library components keep the runtime dependency surface small. The project is designed to use minimal external dependencies. Compiled regular expressions provide predictable per-turn checks. A bounded `ThreadPoolExecutor` enables concurrent call evaluation while preserving input order. The design separates models, policies, auditing, metrics and CLI concerns.
 
 ## 5. Invariants, Concurrency & Edge Conditions
 
@@ -39,7 +39,19 @@ Tests cover empty transcripts, malformed records, duplicate IDs, user-vs-agent s
 
 ## 6. Empirical Benchmarks & Performance Metrics
 
-Run `make test` and `make benchmark` on the target machine. The benchmark generates 100,000 synthetic calls and reports elapsed time, calls/second, p50 and p95 per-call latency, Python version, platform and worker count. Results are machine-specific; the submitted repository should include the actual output captured on the candidate's machine. No performance number is claimed here before measurement.
+The system was benchmarked on Windows 10 using Python 3.11.5 with 100,000 synthetic calls and 4 workers.
+
+| Metric | Result |
+|---|---:|
+| Total calls processed | 100,000 |
+| Workers | 4 |
+| Elapsed time | 9.5747 seconds |
+| Throughput | 10,444.16 calls/second |
+| Sampled p50 latency | 0.0298 ms |
+| Sampled p95 latency | 0.0539 ms |
+| Flagged calls | 9,975 |
+
+The benchmark measures transcript-level policy auditing and excludes JSONL ingestion, network communication, persistence and ASR/model inference. Results are specific to the test machine and synthetic workload and are not production-scale guarantees.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 
