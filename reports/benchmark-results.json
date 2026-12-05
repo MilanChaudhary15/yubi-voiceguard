@@ -1,0 +1,15 @@
+{
+  "benchmark": "synthetic transcript audit",
+  "calls": 100000,
+  "workers": 4,
+  "elapsed_seconds": 2.7057,
+  "calls_per_second": 36959.41,
+  "mean_wall_time_per_call_ms": 0.0271,
+  "single_call_latency_sample_size": 10000,
+  "single_call_latency_p50_ms": 0.0059,
+  "single_call_latency_p95_ms": 0.0074,
+  "flagged_calls": 9975,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "note": "Synthetic in-memory workload; excludes JSONL ingestion, network, persistence and ASR/model inference."
+}

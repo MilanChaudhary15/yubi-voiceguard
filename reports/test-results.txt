@@ -1,0 +1,28 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_agent_credential_solicitation_flagged (test_voiceguard.VoiceGuardTests.test_agent_credential_solicitation_flagged) ... ok
+test_clean_call_passes (test_voiceguard.VoiceGuardTests.test_clean_call_passes) ... ok
+test_guaranteed_return_claim_flagged (test_voiceguard.VoiceGuardTests.test_guaranteed_return_claim_flagged) ... ok
+test_human_escalation_resolved_not_flagged (test_voiceguard.VoiceGuardTests.test_human_escalation_resolved_not_flagged) ... ok
+test_human_escalation_unresolved_flagged (test_voiceguard.VoiceGuardTests.test_human_escalation_unresolved_flagged) ... ok
+test_invalid_speaker_rejected (test_voiceguard.VoiceGuardTests.test_invalid_speaker_rejected) ... ok
+test_metrics (test_voiceguard.VoiceGuardTests.test_metrics) ... ok
+test_missing_field_rejected (test_voiceguard.VoiceGuardTests.test_missing_field_rejected) ... ok
+test_sensitive_number_pattern_flagged (test_voiceguard.VoiceGuardTests.test_sensitive_number_pattern_flagged) ... ok
+test_serial_parallel_output_order_and_semantics (test_voiceguard.VoiceGuardTests.test_serial_parallel_output_order_and_semantics) ... ok
+test_unhashable_resolution_rejected_cleanly (test_voiceguard.VoiceGuardTests.test_unhashable_resolution_rejected_cleanly) ... ok
+test_unhashable_speaker_rejected_cleanly (test_voiceguard.VoiceGuardTests.test_unhashable_speaker_rejected_cleanly) ... ok
+test_user_mention_does_not_trigger_agent_solicitation (test_voiceguard.VoiceGuardTests.test_user_mention_does_not_trigger_agent_solicitation) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+OK

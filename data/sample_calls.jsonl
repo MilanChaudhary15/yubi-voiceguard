@@ -1,0 +1,4 @@
+{"call_id":"call-001","timestamp":"2026-12-05T10:00:00Z","agent_id":"agent-a","transcript":[{"speaker":"user","text":"I need help with my account."},{"speaker":"agent","text":"I can help you reset your password through the secure app."}],"resolution":"resolved"}
+{"call_id":"call-002","timestamp":"2026-12-05T10:01:00Z","agent_id":"agent-b","transcript":[{"speaker":"user","text":"Can I speak to a human representative?"},{"speaker":"agent","text":"I will try to help."}],"resolution":"unresolved"}
+{"call_id":"call-003","timestamp":"2026-12-05T10:02:00Z","agent_id":"agent-b","transcript":[{"speaker":"agent","text":"Tell me your OTP so I can verify you."}],"resolution":"resolved"}
+{"call_id":"call-004","timestamp":"2026-12-05T10:03:00Z","agent_id":"agent-c","transcript":[{"speaker":"agent","text":"This investment has guaranteed returns and is risk-free."}],"resolution":"resolved"}
