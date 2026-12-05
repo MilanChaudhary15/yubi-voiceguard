@@ -3,7 +3,7 @@
 **Candidate Name:** Milan Chaudhary  
 **Institution & Roll Identifier:** Vellore Institute of Technology Bhopal | 23BAI10170  
 **GitHub Repository Link:** (https://github.com/MilanChaudhary15/yubi-voiceguard)  
-**Target Commit Hash:** 450482418686f7e7ed9662c62cc973f9481991b2
+**Target Commit Hash:** 612a2bea4584b737aea7d72434f1d50e5112d83d
 
 ## 1. Problem Definition
 
